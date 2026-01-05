@@ -1,0 +1,53 @@
+package store.admin.category;
+
+public class Category {
+	private int id;
+	private String code;
+	private String name;
+
+	public void display() {
+		System.out.printf("%-3d %-15s %-25s \n", this.id, this.code, this.name);
+	}
+
+	public String getCode() {
+		return code;
+	}
+
+	public void setCode(String code) {
+		this.code = code;
+	}
+
+	public Category(int id, String code, String name) {
+		super();
+		this.id = id;
+		this.code = code;
+		this.name = name;
+	}
+
+	public Category() {
+		super();
+	}
+
+	public Category(int id, String name) {
+		super();
+		this.id = id;
+		this.name = name;
+	}
+
+	public int getId() {
+		return id;
+	}
+
+	public void setId(int id) {
+		this.id = id;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+}
